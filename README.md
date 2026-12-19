@@ -1,5 +1,7 @@
 # Lights Out Blitz — minimum-press solver
 
+![Lights Out Blitz](docs/intro.png)
+
 Exact solver for the make.fun brief "Lights Out Blitz: Fastest
 Minimum-Press Solver", built locally for reuse. It was not submitted to
 the competition (the bounty charges a $1.75 entry fee).
